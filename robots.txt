@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://husnajuman5.github.io/sitemap.xml
